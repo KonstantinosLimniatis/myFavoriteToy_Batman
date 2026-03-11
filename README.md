@@ -1,4 +1,4 @@
-# Lab03 Project
+# Batman Project
 
 This repository contains a simple web project with the following files:
 
